@@ -24,6 +24,33 @@ if exist(fullfile(dmc, 'A0_mc.mat'), 'file')
     fprintf('A0 : latence L = %d cycles\n', L);
 end
 
+%% A1
+if exist(fullfile(dmc, 'A1_mc.mat'), 'file')
+    r = load(fullfile(dref, 'A1_ref.mat'));
+    s = load(fullfile(dmc, 'A1_mc.mat'));
+    L = trouver_latence(r.y, s.y_mc(:));
+    ecrire_adaptatif('A1_LMS', r, s, L, x, d, Ns, dcsv);
+    fprintf('A1 : latence L = %d cycles\n', L);
+end
+
+function ecrire_adaptatif(nom, r, s, L, x, d, Ns, dcsv)
+% CSV signaux et poids d'une architecture adaptative
+n = (1:Ns)';
+y_mc = decaler(s.y_mc(:), L, Ns);
+e_mc = decaler(s.e_mc(:), L, Ns);
+T = table(n, x, d, r.y, y_mc, r.e(:), e_mc, abs(r.y - y_mc), abs(r.e(:) - e_mc), ...
+    'VariableNames', {'n', 'x', 'd', 'y_matlab', 'y_mc', 'e_matlab', 'e_mc', 'abs_err_y', 'abs_err_e'});
+writetable(T, fullfile(dcsv, [nom '_signals.csv']));
+W = table(n);
+for k = 1:5
+    W.(sprintf('w%d_matlab', k-1)) = r.W(:, k);
+end
+for k = 1:5
+    W.(sprintf('w%d_mc', k-1)) = decaler(s.W_mc(:, k), L, Ns);
+end
+writetable(W, fullfile(dcsv, [nom '_weights.csv']));
+end
+
 function L = trouver_latence(ref, mc)
 % decalage entier (0 a 20) qui minimise l'ecart max entre ref(n) et mc(n+L)
 meilleur = inf; L = 0;
