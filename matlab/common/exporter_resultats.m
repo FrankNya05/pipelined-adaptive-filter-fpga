@@ -42,6 +42,27 @@ if exist(fullfile(dmc, 'A2_mc.mat'), 'file')
     fprintf('A2 : latence L = %d cycles\n', L);
 end
 
+%% A3 : reference = A2 MATLAB, comparaison directe avec A2 Model Composer
+if exist(fullfile(dmc, 'A3_mc.mat'), 'file')
+    r  = load(fullfile(dref, 'A2_ref.mat'));
+    s2 = load(fullfile(dmc, 'A2_mc.mat'));
+    s3 = load(fullfile(dmc, 'A3_mc.mat'));
+    Ly = trouver_latence(r.y, s3.y_mc(:));          % latence des sorties y et e
+    Lw = trouver_latence(r.W(:,1), s3.W_mc(:,1));   % latence des poids
+    y3 = decaler(s3.y_mc(:), Ly, Ns);  e3 = decaler(s3.e_mc(:), Ly, Ns);
+    y2 = decaler(s2.y_mc(:), 0, Ns);   e2 = decaler(s2.e_mc(:), 0, Ns);
+    T = table(n, x, d, r.y, y2, y3, r.e(:), e2, e3, abs(r.y - y3), abs(r.e(:) - e3), abs(y2 - y3), abs(e2 - e3), ...
+        'VariableNames', {'n', 'x', 'd', 'y_matlab', 'y_a2', 'y_mc', 'e_matlab', 'e_a2', 'e_mc', ...
+                          'abs_err_y', 'abs_err_e', 'abs_diff_y_a2_a3', 'abs_diff_e_a2_a3'});
+    writetable(T, fullfile(dcsv, 'A3_RLA_Retimed_signals.csv'));
+    P = table(n);
+    for k = 1:5, P.(sprintf('w%d_matlab', k-1)) = r.W(:, k); end
+    for k = 1:5, P.(sprintf('w%d_a2', k-1)) = decaler(s2.W_mc(:, k), 0, Ns); end
+    for k = 1:5, P.(sprintf('w%d_mc', k-1)) = decaler(s3.W_mc(:, k), Lw, Ns); end
+    writetable(P, fullfile(dcsv, 'A3_RLA_Retimed_weights.csv'));
+    fprintf('A3 : latence L = %d cycles sur y et e, %d sur les poids\n', Ly, Lw);
+end
+
 function ecrire_adaptatif(nom, r, s, L, x, d, Ns, dcsv)
 % CSV signaux et poids d'une architecture adaptative
 n = (1:Ns)';

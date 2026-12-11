@@ -1,6 +1,7 @@
 %% Calcul des metriques de validation et de convergence a partir des CSV
 % Pour chaque architecture : Emax, MAE et MSE sur y ; Emax et MSE sur e ;
 % ecart max par coefficient ; MSE_start (1-200), MSE_ss (1801-2000), Ge.
+% Pour A3 : ecarts directs A2-A3 apres alignement.
 % Resultat : data/csv/validation_metrics.csv
 
 racine = fileparts(fileparts(fileparts(mfilename('fullpath'))));
@@ -43,6 +44,19 @@ for a = 1:size(archis, 1)
                  'MSE_start_matlab', 'MSE_ss_matlab', 'Ge_matlab_dB', 'MSE_start_mc', 'MSE_ss_mc', 'Ge_mc_dB'}
             l.(c{1}) = NaN;
         end
+    end
+    % equivalence directe A2-A3 (A3 seulement)
+    l.Emax_y_a2_a3 = NaN; l.MSE_y_a2_a3 = NaN; l.Emax_w_a2_a3 = NaN;
+    if ismember('y_a2', S.Properties.VariableNames)
+        ok2 = ok & ~isnan(S.y_a2);
+        l.Emax_y_a2_a3 = max(abs(S.y_a2(ok2) - S.y_mc(ok2)));
+        l.MSE_y_a2_a3 = mean((S.y_a2(ok2) - S.y_mc(ok2)).^2);
+        P = readtable(fullfile(dcsv, [archis{a,2} '_weights.csv']));
+        ew = 0;
+        for k = 0:4
+            ew = max(ew, max(abs(P.(sprintf('w%d_a2', k)) - P.(sprintf('w%d_mc', k))), [], 'omitnan'));
+        end
+        l.Emax_w_a2_a3 = ew;
     end
     res = [res; l]; %#ok<AGROW>
 end
