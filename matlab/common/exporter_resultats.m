@@ -1,0 +1,44 @@
+%% Export des CSV de validation (MATLAB vs Model Composer)
+% Lit data/ref/*_ref.mat (references MATLAB) et data/mc/*_mc.mat (sorties
+% des simulations Model Composer), mesure la latence L de chaque modele et
+% ecrit les CSV de data/csv apres alignement.
+
+racine = fileparts(fileparts(fileparts(mfilename('fullpath'))));
+dref = fullfile(racine, 'data', 'ref');
+dmc  = fullfile(racine, 'data', 'mc');
+dcsv = fullfile(racine, 'data', 'csv');
+load(fullfile(racine, 'data', 'inputs', 'dataset.mat'), 'x', 'd', 'Ns');
+n = (1:Ns)';
+
+%% A0
+if exist(fullfile(dmc, 'A0_mc.mat'), 'file')
+    r = load(fullfile(dref, 'A0_ref.mat'));
+    s = load(fullfile(dmc, 'A0_mc.mat'));
+    L = trouver_latence(r.y, s.y_mc(:));
+    y_mc = decaler(s.y_mc(:), L, Ns);
+    T = table(n, x, r.y, y_mc, abs(r.y - y_mc), ...
+        'VariableNames', {'n', 'x', 'y_matlab', 'y_mc', 'abs_err_y'});
+    writetable(T, fullfile(dcsv, 'A0_FIR_signals.csv'));
+    k = (0:4)';
+    writetable(table(k, r.w, 'VariableNames', {'k', 'w_k'}), fullfile(dcsv, 'A0_FIR_coefficients.csv'));
+    fprintf('A0 : latence L = %d cycles\n', L);
+end
+
+function L = trouver_latence(ref, mc)
+% decalage entier (0 a 20) qui minimise l'ecart max entre ref(n) et mc(n+L)
+meilleur = inf; L = 0;
+for k = 0:20
+    m = min(numel(ref), numel(mc) - k);
+    ecart = max(abs(ref(1:m) - mc(1+k:m+k)));
+    if ecart < meilleur
+        meilleur = ecart; L = k;
+    end
+end
+end
+
+function v = decaler(mc, L, Ns)
+% retire les L premiers echantillons ; complete par NaN si la simulation est plus courte
+v = nan(Ns, 1);
+m = min(Ns, numel(mc) - L);
+v(1:m) = mc(1+L:m+L);
+end
