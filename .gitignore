@@ -1,0 +1,39 @@
+# notes de travail et documents du cours
+00_PILOTAGE/
+docs/
+labs_A_reference/
+labs_B_reference/
+outils/
+
+# Vivado / Vitis
+*.jou
+*.log
+*.str
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.hw/
+*.ip_user_files/
+.Xil/
+*.dcp
+*.bit
+*.xpr
+*.bd
+vivado_pid*
+
+# Model Composer / Simulink
+slprj/
+*.slxc
+*.autosave
+*.asv
+netlist/
+**/hdl_netlist/
+**/sysgen/
+
+# MATLAB
+*.mex*
+
+# systeme
+desktop.ini
+Thumbs.db
