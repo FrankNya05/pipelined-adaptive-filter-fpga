@@ -33,6 +33,15 @@ if exist(fullfile(dmc, 'A1_mc.mat'), 'file')
     fprintf('A1 : latence L = %d cycles\n', L);
 end
 
+%% A2
+if exist(fullfile(dmc, 'A2_mc.mat'), 'file')
+    r = load(fullfile(dref, 'A2_ref.mat'));
+    s = load(fullfile(dmc, 'A2_mc.mat'));
+    L = trouver_latence(r.y, s.y_mc(:));
+    ecrire_adaptatif('A2_RLA_D1_5_D2_3', r, s, L, x, d, Ns, dcsv);
+    fprintf('A2 : latence L = %d cycles\n', L);
+end
+
 function ecrire_adaptatif(nom, r, s, L, x, d, Ns, dcsv)
 % CSV signaux et poids d'une architecture adaptative
 n = (1:Ns)';
