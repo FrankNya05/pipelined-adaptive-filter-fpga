@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Fri Dec 11 09:00:45 2026
+| Date         : Fri Dec 11 09:33:36 2026
 | Host         : Frank running 64-bit major release  (build 9200)
 | Command      : report_utilization -hierarchical -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/A1/A1_utilization_hier.rpt
 | Design       : a1_lms
@@ -23,7 +23,6 @@ Table of Contents
 |                   Instance                  |                             Module                            | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
 +---------------------------------------------+---------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
 | a1_lms                                      |                                                         (top) |        422 |        422 |       0 |    0 | 144 |      0 |      0 |         10 |
-|   (a1_lms)                                  |                                                         (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
 |   a1_lms_struct                             |                                                 a1_lms_struct |        422 |        422 |       0 |    0 | 144 |      0 |      0 |         10 |
 |     erreur                                  |                                                 a1_lms_erreur |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |
 |       ce                                    |                                              a1_lms_xlconvert |          8 |          8 |       0 |    0 |   0 |      0 |      0 |          0 |

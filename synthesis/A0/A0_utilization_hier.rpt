@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Fri Dec 11 08:53:30 2026
+| Date         : Fri Dec 11 09:31:33 2026
 | Host         : Frank running 64-bit major release  (build 9200)
 | Command      : report_utilization -hierarchical -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/A0/A0_utilization_hier.rpt
 | Design       : a0_fir
@@ -23,7 +23,6 @@ Table of Contents
 |                 Instance                 |                          Module                          | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
 +------------------------------------------+----------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
 | a0_fir                                   |                                                    (top) |        138 |        138 |       0 |    0 |  64 |      0 |      0 |          5 |
-|   (a0_fir)                               |                                                    (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
 |   a0_fir_struct                          |                                            a0_fir_struct |        138 |        138 |       0 |    0 |  64 |      0 |      0 |          5 |
 |     a1                                   |                                          a0_fir_xladdsub |         33 |         33 |       0 |    0 |   0 |      0 |      0 |          0 |
 |       comp0.core_instance0               |                                 a0_fir_c_addsub_v12_0_i0 |         33 |         33 |       0 |    0 |   0 |      0 |      0 |          0 |

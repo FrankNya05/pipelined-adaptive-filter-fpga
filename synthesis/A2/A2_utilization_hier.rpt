@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Fri Dec 11 09:25:16 2026
+| Date         : Fri Dec 11 09:36:27 2026
 | Host         : Frank running 64-bit major release  (build 9200)
 | Command      : report_utilization -hierarchical -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/A2/A2_utilization_hier.rpt
 | Design       : a2_rla_d1_5_d2_3
@@ -23,7 +23,6 @@ Table of Contents
 |                   Instance                   |                                  Module                                  | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
 +----------------------------------------------+--------------------------------------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
 | a2_rla_d1_5_d2_3                             |                                                                    (top) |        919 |        807 |       0 |  112 | 560 |      0 |      0 |         10 |
-|   (a2_rla_d1_5_d2_3)                         |                                                                    (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |          0 |
 |   a2_rla_d1_5_d2_3_struct                    |                                                  a2_rla_d1_5_d2_3_struct |        919 |        807 |       0 |  112 | 560 |      0 |      0 |         10 |
 |     a2_rla_dut                               |                                              a2_rla_d1_5_d2_3_a2_rla_dut |        919 |        807 |       0 |  112 | 560 |      0 |      0 |         10 |
 |       erreur                                 |                                                  a2_rla_d1_5_d2_3_erreur |         25 |         25 |       0 |    0 |   0 |      0 |      0 |          0 |

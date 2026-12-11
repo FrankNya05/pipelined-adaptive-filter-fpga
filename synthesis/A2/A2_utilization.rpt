@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Fri Dec 11 09:25:16 2026
+| Date         : Fri Dec 11 09:36:27 2026
 | Host         : Frank running 64-bit major release  (build 9200)
 | Command      : report_utilization -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/A2/A2_utilization.rpt
 | Design       : a2_rla_d1_5_d2_3
@@ -95,7 +95,7 @@ Warning! LUT value is adjusted to account for LUT combining.
 +-----------------------------+------+-------+------------+-----------+-------+
 |          Site Type          | Used | Fixed | Prohibited | Available | Util% |
 +-----------------------------+------+-------+------------+-----------+-------+
-| Bonded IOB                  |  145 |     0 |          0 |       400 | 36.25 |
+| Bonded IOB                  |    0 |     0 |          0 |       400 |  0.00 |
 | Bonded IPADs                |    0 |     0 |          0 |        26 |  0.00 |
 | Bonded OPADs                |    0 |     0 |          0 |        16 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |          0 |         8 |  0.00 |
@@ -122,7 +122,7 @@ Warning! LUT value is adjusted to account for LUT combining.
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| BUFGCTRL   |    1 |     0 |          0 |        32 |  3.13 |
+| BUFGCTRL   |    0 |     0 |          0 |        32 |  0.00 |
 | BUFIO      |    0 |     0 |          0 |        32 |  0.00 |
 | MMCME2_ADV |    0 |     0 |          0 |         8 |  0.00 |
 | PLLE2_ADV  |    0 |     0 |          0 |         8 |  0.00 |
@@ -161,14 +161,11 @@ Warning! LUT value is adjusted to account for LUT combining.
 | CARRY4   |  212 |          CarryLogic |
 | LUT6     |  114 |                 LUT |
 | SRLC32E  |  112 |  Distributed Memory |
-| OBUF     |  112 |                  IO |
-| IBUF     |   33 |                  IO |
 | LUT4     |   19 |                 LUT |
 | LUT3     |   15 |                 LUT |
 | DSP48E1  |   10 |    Block Arithmetic |
 | LUT1     |    7 |                 LUT |
 | LUT5     |    2 |                 LUT |
-| BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 
 
