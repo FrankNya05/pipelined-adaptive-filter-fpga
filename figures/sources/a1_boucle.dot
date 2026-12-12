@@ -1,0 +1,19 @@
+digraph A1 {
+  rankdir=LR; nodesep=0.35; ranksep=0.45;
+  node [fontname="Liberation Serif", fontsize=12, shape=box, style="rounded"];
+  edge [fontname="Liberation Serif", fontsize=11];
+  W  [label="registre\nw(n-1)", shape=box, style="filled", fillcolor="#e8e8e8"];
+  P  [label="produit p_k\nDSP : 2.90 ns"];
+  S  [label="4 additions du FIR\n+ conversion cy\n6.09 ns"];
+  E  [label="e = d - y\n+ conversion ce\n1.19 ns"];
+  MU [label="mu.e + conversion cmu\n1.70 ns"];
+  G  [label="gradient mu.e.x_k\nDSP : 2.71 ns"];
+  U  [label="addition u_k\n+ conversion cw_k\n3.05 ns"];
+  X  [label="x(n-k)", shape=plaintext];
+  D  [label="d(n)", shape=plaintext];
+  X -> P; W -> P; P -> S; S -> E; D -> E; E -> MU; MU -> G; X -> G [style=dashed]; G -> U;
+  U -> W [label="  1 registre (D)", color="#c0392b", fontcolor="#c0392b", penwidth=2];
+  W -> U [style=dashed, label="w(n-1)"];
+  labelloc=b; fontname="Liberation Serif"; fontsize=12;
+  label="Boucle d'erreur : 17.65 ns de logique pour 1 registre  ->  T_inf(A1) = 17.65 ns";
+}

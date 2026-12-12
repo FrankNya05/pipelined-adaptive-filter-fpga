@@ -124,3 +124,17 @@ set(gca, 'XTickLabel', strrep(X.implementation_id, '_', '\_'), 'XTickLabelRotati
 title('Debit = F_{max} x echantillons par cycle');
 sauver(f, 'cross_flow_debit'); close(f);
 disp('figures ecrites');
+
+%% A3 : ecart direct avec A2 apres alignement (L = 1)
+S = readtable(fullfile(dcsv, 'A3_RLA_Retimed_signals.csv'));
+W = readtable(fullfile(dcsv, 'A3_RLA_Retimed_weights.csv'));
+dw = zeros(height(W), 1);
+for k = 0:4, dw = max(dw, abs(W.(sprintf('w%d_a2', k)) - W.(sprintf('w%d_mc', k)))); end
+f = figure('Visible', 'off', 'Position', [100 100 900 420]);
+plot(S.n, S.abs_diff_y_a2_a3, 'b', S.n, S.abs_diff_e_a2_a3, 'r--', W.n, dw, 'k:', 'LineWidth', 1.2); grid on;
+ylim([-1e-4 1e-3]); xlabel('n'); ylabel('ecart absolu');
+legend('|y_{A2}(n) - y_{A3}(n+1)|', '|e_{A2}(n) - e_{A3}(n+1)|', 'max_k |w_{k,A2} - w_{k,A3}|');
+title(sprintf('Equivalence A2 - A3 apres alignement : ecart max y = %g, e = %g, w = %g', ...
+    max(S.abs_diff_y_a2_a3), max(S.abs_diff_e_a2_a3), max(dw)));
+sauver(f, 'A3_ecart_A2'); close(f);
+disp('figure ecart A2-A3 ecrite');
