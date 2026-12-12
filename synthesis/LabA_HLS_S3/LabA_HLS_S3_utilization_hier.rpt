@@ -1,0 +1,51 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Dec 11 20:54:15 2026
+| Host         : Frank running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/LabA_HLS_S3/LabA_HLS_S3_utilization_hier.rpt
+| Design       : fir_LMS
+| Device       : xc7k160tfbg676-3
+| Speed File   : -3
+| Design State : Synthesized
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------------------------+-------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|                   Instance                   |                   Module                  | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------------------------+-------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| fir_LMS                                      |                                     (top) |        669 |        669 |       0 |    0 | 291 |      0 |      0 |         11 |
+|   (fir_LMS)                                  |                                     (top) |        104 |        104 |       0 |    0 | 291 |      0 |      0 |          0 |
+|   mul_mul_16s_16s_32_4_1_U1                  |            fir_LMS_mul_mul_16s_16s_32_4_1 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_19 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U10                 |          fir_LMS_mul_mul_16s_16s_32_4_1_0 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_18 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U11                 |          fir_LMS_mul_mul_16s_16s_32_4_1_1 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_17 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U2                  |          fir_LMS_mul_mul_16s_16s_32_4_1_2 |        111 |        111 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_16 |        111 |        111 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U3                  |          fir_LMS_mul_mul_16s_16s_32_4_1_3 |         34 |         34 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_15 |         34 |         34 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U4                  |          fir_LMS_mul_mul_16s_16s_32_4_1_4 |          6 |          6 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_14 |          6 |          6 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U5                  |          fir_LMS_mul_mul_16s_16s_32_4_1_5 |         85 |         85 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_13 |         85 |         85 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U6                  |          fir_LMS_mul_mul_16s_16s_32_4_1_6 |         31 |         31 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_12 |         31 |         31 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U7                  |          fir_LMS_mul_mul_16s_16s_32_4_1_7 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_11 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U8                  |          fir_LMS_mul_mul_16s_16s_32_4_1_8 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_10 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   mul_mul_16s_16s_32_4_1_U9                  |          fir_LMS_mul_mul_16s_16s_32_4_1_9 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U |    fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0 |         60 |         60 |       0 |    0 |   0 |      0 |      0 |          1 |
++----------------------------------------------+-------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+

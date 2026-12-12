@@ -40,3 +40,6 @@ Thumbs.db
 data/ref/
 data/mc/
 *_resume.txt
+data/hls/
+data/vhdl/
+synthesis/*/projet_*/

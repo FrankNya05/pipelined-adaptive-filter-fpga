@@ -1,0 +1,756 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Dec 11 20:54:15 2026
+| Host         : Frank running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 10 -nworst 1 -path_type full -input_pins -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/LabA_HLS_S3/LabA_HLS_S3_timing_paths.rpt
+| Design       : fir_LMS
+| Device       : 7k160t-fbg676
+| Speed File   : -3  PRODUCTION 1.12 2017-02-17
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[0]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[0]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[0]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[10]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[10]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[10]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[12]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[12]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[12]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[13]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[13]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[13]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[14]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[14]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[14]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[1]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[1]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[1]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[2]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[2]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[2]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+Slack (MET) :             6.058ns  (required time - arrival time)
+  Source:                 mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                            (rising edge-triggered cell DSP48E1 clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[4]/S
+                            (rising edge-triggered cell FDSE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.588ns  (logic 1.387ns (38.661%)  route 2.201ns (61.339%))
+  Logic Levels:           8  (CARRY4=6 LUT2=1 LUT6=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.483ns = ( 10.483 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.508ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                         propagated clock network latency
+                                                      0.508     0.508    
+                         DSP48E1                      0.000     0.508 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/CLK
+                         DSP48E1 (Prop_dsp48e1_CLK_P[16])
+                                                      0.324     0.832 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg/P[16]
+                         net (fo=2, unplaced)         0.434     1.266    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_reg_reg_n_89
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/I1
+                         LUT2 (Prop_lut2_I1_O)        0.043     1.309 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7/O
+                         net (fo=1, unplaced)         0.000     1.309    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[3]_i_7_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/S[1]
+                         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.246     1.555 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3/CO[3]
+                         net (fo=1, unplaced)         0.007     1.562    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_3_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.108     1.670 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_3/O[0]
+                         net (fo=1, unplaced)         0.627     2.297    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/p_Val2_18_fu_1722_p4[3]
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/S[3]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.292     2.589 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.007     2.596    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[3]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.646 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.646    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[7]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CI
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.050     2.696 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     2.696    mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[11]_i_2_n_0
+                                                                      r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/CI
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.154     2.850 r  mul_mul_16s_16s_32_4_1_U10/fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U/LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[15]_i_3/O[3]
+                         net (fo=33, unplaced)        0.528     3.378    p_Result_25_fu_1784_p3
+                                                                      r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/I2
+                         LUT6 (Prop_lut6_I2_O)        0.120     3.498 r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1/O
+                         net (fo=15, unplaced)        0.598     4.096    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1[14]_i_1_n_0
+                         FDSE                                         r  LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[4]/S
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                         propagated clock network latency
+                                                      0.483    10.483    
+                         clock pessimism              0.000    10.483    
+                         clock uncertainty           -0.035    10.447    
+                         FDSE (Setup_fdse_C_S)       -0.294    10.153    LMS_ap_fixed_ap_fixed_ap_fixed_ap_fixed_ap_fixed_16_3_3_0_0_c_1_reg[4]
+  -------------------------------------------------------------------
+                         required time                         10.153    
+                         arrival time                          -4.096    
+  -------------------------------------------------------------------
+                         slack                                  6.058    
+
+
+
+

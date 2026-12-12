@@ -1,0 +1,45 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Dec 11 20:52:48 2026
+| Host         : Frank running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Vivado_stuff/GEI_1064/Projet_Session/synthesis/LabA_HLS_S0/LabA_HLS_S0_utilization_hier.rpt
+| Design       : fir_LMS
+| Device       : xc7k160tfbg676-3
+| Speed File   : -3
+| Design State : Synthesized
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------------------------+------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|                    Instance                    |                  Module                  | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------------------------------+------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| fir_LMS                                        |                                    (top) |        379 |        315 |      64 |    0 | 194 |      0 |      0 |          4 |
+|   (fir_LMS)                                    |                                    (top) |         20 |         20 |       0 |    0 |  55 |      0 |      0 |          0 |
+|   grp_LMS_fu_97                                |                              fir_LMS_LMS |        136 |        120 |      16 |    0 |  51 |      0 |      0 |          2 |
+|     (grp_LMS_fu_97)                            |                              fir_LMS_LMS |         55 |         55 |       0 |    0 |  35 |      0 |      0 |          0 |
+|     c_V_U                                      |  fir_LMS_fir_shift_reg_V_RAM_AUTO_1R1W_3 |         53 |         37 |      16 |    0 |  16 |      0 |      0 |          0 |
+|     mul_mul_16s_16s_32_4_1_U8                  |         fir_LMS_mul_mul_16s_16s_32_4_1_4 |         24 |         24 |       0 |    0 |   0 |      0 |      0 |          1 |
+|       fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_7 |         24 |         24 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     mul_mul_16s_16s_32_4_1_U9                  |         fir_LMS_mul_mul_16s_16s_32_4_1_5 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          1 |
+|       fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_6 |          4 |          4 |       0 |    0 |   0 |      0 |      0 |          1 |
+|   grp_fir_fu_85                                |                              fir_LMS_fir |        191 |        175 |      16 |    0 |  88 |      0 |      0 |          2 |
+|     (grp_fir_fu_85)                            |                              fir_LMS_fir |         39 |         39 |       0 |    0 |  72 |      0 |      0 |          0 |
+|     mul_mul_16s_16s_32_4_1_U1                  |           fir_LMS_mul_mul_16s_16s_32_4_1 |         34 |         34 |       0 |    0 |   0 |      0 |      0 |          1 |
+|       fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U | fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_2 |         34 |         34 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     mul_mul_16s_16s_32_4_1_U2                  |         fir_LMS_mul_mul_16s_16s_32_4_1_0 |         82 |         82 |       0 |    0 |   0 |      0 |      0 |          1 |
+|       fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0_U |   fir_LMS_mul_mul_16s_16s_32_4_1_DSP48_0 |         82 |         82 |       0 |    0 |   0 |      0 |      0 |          1 |
+|     shift_reg_V_U                              |  fir_LMS_fir_shift_reg_V_RAM_AUTO_1R1W_1 |         37 |         21 |      16 |    0 |  16 |      0 |      0 |          0 |
+|   input_V_U                                    |            fir_LMS_input_V_RAM_AUTO_1R1W |         16 |          0 |      16 |    0 |   0 |      0 |      0 |          0 |
+|   updated_c_V_U                                |    fir_LMS_fir_shift_reg_V_RAM_AUTO_1R1W |         16 |          0 |      16 |    0 |   0 |      0 |      0 |          0 |
++------------------------------------------------+------------------------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+
+
