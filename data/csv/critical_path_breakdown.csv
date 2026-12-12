@@ -1,0 +1,102 @@
+architecture,path,order,block,subsystem,operator,cells,delay_ns,cumulative_ns,source_report
+A0,pire chemin,1,z1,(niveau haut),registre (clk->Q),FDRE,0.226,0.226,synthesis/A0/A0_timing_paths.rpt
+A0,pire chemin,2,p1,(niveau haut),multiplication (DSP48E1),DSP48E1,2.904,3.13,synthesis/A0/A0_timing_paths.rpt
+A0,pire chemin,3,a1,(niveau haut),addition/conversion (CARRY4),CARRY4 LUT2,1.084,4.214,synthesis/A0/A0_timing_paths.rpt
+A0,pire chemin,4,a2,(niveau haut),addition/conversion (CARRY4),CARRY4 LUT2,0.914,5.128,synthesis/A0/A0_timing_paths.rpt
+A0,pire chemin,5,a3,(niveau haut),addition/conversion (CARRY4),CARRY4 LUT2,0.914,6.042,synthesis/A0/A0_timing_paths.rpt
+A0,pire chemin,6,a4,(niveau haut),addition/conversion (CARRY4),CARRY4 LUT2,0.919,6.961,synthesis/A0/A0_timing_paths.rpt
+A0,pire chemin,7,port y[33],(niveau haut),routage,,0.508,7.469,synthesis/A0/A0_timing_paths.rpt
+A0,pire reg->reg,1,z1,(niveau haut),registre (clk->Q),FDRE,0.226,0.226,synthesis/A0/A0_chemins_reg_reg.rpt
+A0,pire reg->reg,2,z2,(niveau haut),registre (clk->Q),FDRE,0.135,0.361,synthesis/A0/A0_chemins_reg_reg.rpt
+A1,pire chemin,1,fir/z1,fir,registre (clk->Q),FDRE,0.226,0.226,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,2,fir/p1,fir,multiplication (DSP48E1),DSP48E1,2.904,3.13,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,3,fir/a1,fir,addition/conversion (CARRY4),CARRY4 LUT2,1.084,4.214,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,4,fir/a2,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,5.128,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,5,fir/a3,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,6.042,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,6,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,1.788,7.83,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,7,fir/cy,fir,addition/conversion (CARRY4),CARRY4,0.499,8.329,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,8,fir/a4,fir,logique (LUT),LUT5,0.55,8.879,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,9,fir/cy,fir,logique (LUT),LUT4,0.344,9.223,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,10,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.794,10.017,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,11,erreur/ce,erreur,logique (LUT),LUT3,0.392,10.409,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,12,mise_a_jour_lms/mu_e,mise_a_jour_lms,logique (LUT),LUT4 LUT6,0.57,10.979,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,13,mise_a_jour_lms/cmu,mise_a_jour_lms,addition/conversion (CARRY4),CARRY4,0.445,11.424,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,14,mise_a_jour_lms/mu_e,mise_a_jour_lms,logique (LUT),LUT1,0.685,12.109,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,15,mise_a_jour_lms/dw0,mise_a_jour_lms,multiplication (DSP48E1),DSP48E1,2.714,14.823,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,16,mise_a_jour_lms/u0,mise_a_jour_lms,addition/conversion (CARRY4),CARRY4 LUT2 LUT6,2.064,16.887,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,17,mise_a_jour_lms/cw0,mise_a_jour_lms,addition/conversion (CARRY4),CARRY4 LUT4,0.984,17.871,synthesis/A1/A1_timing_paths.rpt
+A1,pire chemin,18,port out_w0[11],(niveau haut),routage,,0.508,18.379,synthesis/A1/A1_timing_paths.rpt
+A1,pire reg->reg,1,fir/z1,fir,registre (clk->Q),FDRE,0.226,0.226,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,2,fir/p1,fir,multiplication (DSP48E1),DSP48E1,2.904,3.13,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,3,fir/a1,fir,addition/conversion (CARRY4),CARRY4 LUT2,1.084,4.214,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,4,fir/a2,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,5.128,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,5,fir/a3,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,6.042,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,6,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,1.788,7.83,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,7,fir/cy,fir,addition/conversion (CARRY4),CARRY4,0.499,8.329,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,8,fir/a4,fir,logique (LUT),LUT5,0.55,8.879,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,9,fir/cy,fir,logique (LUT),LUT4,0.344,9.223,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,10,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.794,10.017,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,11,erreur/ce,erreur,logique (LUT),LUT3,0.392,10.409,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,12,mise_a_jour_lms/mu_e,mise_a_jour_lms,logique (LUT),LUT4 LUT6,0.57,10.979,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,13,mise_a_jour_lms/cmu,mise_a_jour_lms,addition/conversion (CARRY4),CARRY4,0.445,11.424,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,14,mise_a_jour_lms/mu_e,mise_a_jour_lms,logique (LUT),LUT1,0.685,12.109,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,15,mise_a_jour_lms/dw0,mise_a_jour_lms,multiplication (DSP48E1),DSP48E1,2.714,14.823,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,16,mise_a_jour_lms/u0,mise_a_jour_lms,addition/conversion (CARRY4),CARRY4 LUT2 LUT6,2.064,16.887,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,17,mise_a_jour_lms/cw0,mise_a_jour_lms,addition/conversion (CARRY4),CARRY4 LUT4,0.984,17.871,synthesis/A1/A1_chemins_reg_reg.rpt
+A1,pire reg->reg,18,mise_a_jour_lms/r0/synth_reg_inst,mise_a_jour_lms,registre (clk->Q),FDRE,0.041,17.912,synthesis/A1/A1_chemins_reg_reg.rpt
+A2,pire chemin,1,fir/z1,fir,registre (clk->Q),FDRE,0.226,0.226,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,2,fir/p1,fir,multiplication (DSP48E1),DSP48E1,2.904,3.13,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,3,fir/a1,fir,addition/conversion (CARRY4),CARRY4 LUT2,1.084,4.214,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,4,fir/a2,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,5.128,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,5,fir/a3,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,6.042,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,6,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,1.788,7.83,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,7,fir/cy,fir,addition/conversion (CARRY4),CARRY4,0.499,8.329,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,8,fir/a4,fir,logique (LUT),LUT5,0.55,8.879,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,9,fir/cy,fir,logique (LUT),LUT4,0.344,9.223,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,10,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.756,9.979,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,11,erreur/ce,erreur,logique (LUT),LUT3,0.509,10.488,synthesis/A2/A2_timing_paths.rpt
+A2,pire chemin,12,port out_e[14],(niveau haut),routage,,0.508,10.996,synthesis/A2/A2_timing_paths.rpt
+A2,pire reg->reg,1,fir/z1,fir,registre (clk->Q),FDRE,0.226,0.226,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,2,fir/p1,fir,multiplication (DSP48E1),DSP48E1,2.904,3.13,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,3,fir/a1,fir,addition/conversion (CARRY4),CARRY4 LUT2,1.084,4.214,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,4,fir/a2,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,5.128,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,5,fir/a3,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.914,6.042,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,6,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,1.788,7.83,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,7,fir/cy,fir,addition/conversion (CARRY4),CARRY4,0.499,8.329,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,8,fir/a4,fir,logique (LUT),LUT5,0.55,8.879,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,9,fir/cy,fir,logique (LUT),LUT4,0.344,9.223,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,10,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.756,9.979,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,11,erreur/ce,erreur,logique (LUT),LUT3,0.509,10.488,synthesis/A2/A2_chemins_reg_reg.rpt
+A2,pire reg->reg,12,structure_d1/d1_e,structure_d1,registre (clk->Q),SRLC32E,0.086,10.574,synthesis/A2/A2_chemins_reg_reg.rpt
+A3,pire chemin,1,fir/rt_a2,fir,registre (clk->Q),FDRE,0.254,0.254,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,2,fir/a3,fir,addition/conversion (CARRY4),CARRY4,1.195,1.449,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,3,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,1.788,3.237,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,4,fir/cy,fir,addition/conversion (CARRY4),CARRY4,0.499,3.736,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,5,fir/a4,fir,logique (LUT),LUT5,0.55,4.286,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,6,fir/cy,fir,logique (LUT),LUT4,0.344,4.63,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,7,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.756,5.386,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,8,erreur/ce,erreur,logique (LUT),LUT3,0.509,5.895,synthesis/A3/A3_timing_paths.rpt
+A3,pire chemin,9,port out_e[14],(niveau haut),routage,,0.508,6.403,synthesis/A3/A3_timing_paths.rpt
+A3,pire reg->reg,1,fir/rt_a2,fir,registre (clk->Q),FDRE,0.254,0.254,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,2,fir/a3,fir,addition/conversion (CARRY4),CARRY4,1.195,1.449,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,3,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,1.788,3.237,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,4,fir/cy,fir,addition/conversion (CARRY4),CARRY4,0.499,3.736,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,5,fir/a4,fir,logique (LUT),LUT5,0.55,4.286,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,6,fir/cy,fir,logique (LUT),LUT4,0.344,4.63,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,7,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.756,5.386,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,8,erreur/ce,erreur,logique (LUT),LUT3,0.509,5.895,synthesis/A3/A3_chemins_reg_reg.rpt
+A3,pire reg->reg,9,structure_d1/d1_e,structure_d1,registre (clk->Q),SRLC32E,0.152,6.047,synthesis/A3/A3_chemins_reg_reg.rpt
+A3_P2,pire chemin,1,fir/rt_p3,fir,registre (clk->Q),FDRE,0.226,0.226,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire chemin,2,fir/a3,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.654,0.88,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire chemin,3,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,2.134,3.014,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire chemin,4,fir/cy,fir,addition/conversion (CARRY4),CARRY4 LUT5,1.347,4.361,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire chemin,5,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.706,5.067,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire chemin,6,erreur/ce,erreur,logique (LUT),LUT4,0.555,5.622,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire chemin,7,port out_e[10],(niveau haut),routage,,0.508,6.13,synthesis/chapter11/P2/P2_timing_paths.rpt
+A3_P2,pire reg->reg,1,fir/rt_p3,fir,registre (clk->Q),FDRE,0.226,0.226,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt
+A3_P2,pire reg->reg,2,fir/a3,fir,addition/conversion (CARRY4),CARRY4 LUT2,0.654,0.88,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt
+A3_P2,pire reg->reg,3,fir/a4,fir,addition/conversion (CARRY4),CARRY4 LUT2 LUT4 LUT6,2.134,3.014,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt
+A3_P2,pire reg->reg,4,fir/cy,fir,addition/conversion (CARRY4),CARRY4 LUT5,1.347,4.361,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt
+A3_P2,pire reg->reg,5,erreur/sub_e,erreur,addition/conversion (CARRY4),CARRY4 LUT2,0.706,5.067,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt
+A3_P2,pire reg->reg,6,erreur/ce,erreur,logique (LUT),LUT4,0.555,5.622,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt
+A3_P2,pire reg->reg,7,structure_d1/d1_e,structure_d1,registre (clk->Q),SRLC32E,0.152,5.774,synthesis/chapter11/P2/P2_chemins_reg_reg.rpt

@@ -1,0 +1,10 @@
+criterion,selected_architecture,selected_precision,measured_value,comparison_reference,engineering_interpretation
+timing a 10 ns,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","WNS = +3.327 ns (PASS)","A2 : -1.538 ns (FAIL), A1 : -8.921 ns (FAIL)","seule la structure retimee respecte la contrainte avec marge"
+F_max,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","149.9 MHz","A1 : 52.9 MHz, A3 P0 : 144.0 MHz","gain venant de RLA + retiming ; la reduction a 12 bits ajoute peu (+4 %)"
+debit,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","149.9 Mech/s (1 ech/cycle)","HLS S3 reproduit : 21.1 Mech/s (II = 12) ; A1 : 52.9 Mech/s","comparaison HLS qualifiee : algorithme different (RLA)"
+equivalence A2-A3,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","ecart max y = 0, poids = 0","A2 Model Composer","retiming valide : meme fonction, latence +1 cycle"
+convergence,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","MSE_ss = 0.0210, Ge = 3.82 dB","A1 : MSE_ss = 0.0204 ; A3 P0 : 0.0210","cout du RLA visible mais faible ; la quantification P2 ne le change pas"
+precision,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","SNR_q = 47.4 dB, MSE_y = 4.1e-06","P0 : 59.6 dB","bruit de quantification tres en dessous de l'erreur residuelle du LMS"
+overflow,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","N_overflow = 0","format uniforme 1 bit entier : 1924 (sat) / 591 (wrap)","allocation heterogene necessaire ; saturation gardee par securite"
+ressources,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","LUT 702, FF 628, DSP 10, BRAM 0","A3 P0 : LUT 919, FF 834 ; A1 : LUT 422, FF 144","P2 compense une partie du cout en registres du retiming ; DSP inchanges"
+latence,A3_FINAL (A3 retimee),"P2 : 12 bits, ROUND, SAT","1 cycle","A1 : 0 cycle","un cycle de latence en echange d'une horloge 2.8 fois plus rapide"
