@@ -1,0 +1,9 @@
+wbs_id,task,hours_R1,hours_R2,delta_cost,reason,evidence
+3,Interfaces AXI4-Stream et AXI4-Lite,32,36,400,alignement de la latence d'un cycle (A3),latence L = 1 (section 6)
+5,Implémentation et fermeture du timing,12,8,-400,marge de 3.3 ns mesurée (P2),WNS +3.327 ns
+7a,Validation sur carte,32,40,480,tests de saturation sur nouvelles données (marges P2),marges x et w0 (tableau wl)
+7b,Encadrement de la validation,8,12,400,idem,idem
+8,Banc de régression,16,10,-600,modèle au bit près et scripts déjà faits,chapter11_analysis.m
+9,Documentation,16,20,400,plages validées et limites à documenter,section 12
+11,Simulation post-implémentation,0,12,1200,non faite dans le projet,statut non mesuré (section 12)
+12,Adaptation des interfaces de 16 à 12 bits,0,6,600,précision P2 retenue,P_FINAL = P2

@@ -1,0 +1,17 @@
+quantity,value,unit,comment
+C_NRE R1,18520,$,
+C_NRE R2,21000,$,
+C_maint (3 ans),8640,$,24 h E + 8 h T par an
+"C_LC,eng",29640,$,
+C_opt,7400,$,"74 h E : RLA 24, retiming 20, précision 20, validation 10"
+V_BE,211.4,unités,hypothèse H1
+bénéfice net 10 unités,-7050,$,hypothèse H1
+bénéfice net 100 unités,-3900,$,hypothèse H1
+bénéfice net 1000 unités,27600,$,hypothèse H1
+V_BE (0.75 C_opt),158.6,unités,sensibilité
+V_BE (1.00 C_opt),211.4,unités,sensibilité
+V_BE (1.25 C_opt),264.3,unités,sensibilité
+B_reuse N_P = 1,14700.0,$,alpha = 0.30
+B_reuse N_P = 3,44100.0,$,alpha = 0.30
+B_reuse N_P = 5,73500.0,$,alpha = 0.30
+redesign tardif évité (hors C_opt),3360,$,24 h E + 16 h T de ré-intégration

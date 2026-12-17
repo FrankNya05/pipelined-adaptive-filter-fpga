@@ -1,0 +1,8 @@
+decision,choice,evidence,status,date
+Formulation de A2,"RLA, D1 = 5, D2 = 3, LA = 3",01_CSV/A2_choix_LA.csv ; confirmé par C2 et C3,décidée,2026-12-16
+Cut-set de A3,deux cut-sets pris sur D1 (C1),rapport section 6.3,décidée ; coupe S|C de C2 en travaux futurs,2026-12-16
+Architecture officielle,"C1 parmi C1, C2, C3",team_design_candidates.csv ; rapport section 11.3,décidée,2026-12-16
+P_FINAL,"P2 : 12 bits, ROUND, SAT",01_CSV/chapter11_precision.csv,décidée,2026-12-11
+Comparabilité cross-flow,HLS : A ; VHDL : B ; A3 face à HLS : B qualifiée,01_CSV/cross_flow_comparison.csv ; X3,décidée,2026-12-16
+Recommandation finale,A3_FINAL,01_CSV/final_decision.csv,décidée,2026-12-16
+Analyse économique de référence,classeur NRE de Fulbert ; estimation de Frank en vérification (X11),07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx,décidée,2026-12-16

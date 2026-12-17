@@ -1,0 +1,27 @@
+item,file,commit,date,status
+A0,00_MODELS/A0_FIR.slx,d0ebc84,2026-12-11,validé
+A1,00_MODELS/A1_LMS.slx,d0ebc84,2026-12-11,validé
+A2,00_MODELS/A2_RLA_D1_5_D2_3.slx,b848a9e,2026-12-11,validé
+A3,00_MODELS/A3_RLA_Retimed.slx,d887297,2026-12-11,validé
+A3_FINAL,A3_RLA_Retimed.slx + chapter11_config('P2'),6504388,2026-12-11,retenu
+Reproduction HLS,dépôt hls/,917aafe,2026-12-11,validé
+Reproduction VHDL,dépôt vhdl/,743b791,2026-12-11,validé
+commit,structure du dépôt,c64de9b,2026-12-11,historique
+commit,jeu de données,7ac42a9,2026-12-11,historique
+commit,"références A0, A1",4f4e7f1,2026-12-11,historique
+commit,A0,ccc82f2,2026-12-11,historique
+commit,A1,df22699,2026-12-11,historique
+commit,A2,31d7a2d,2026-12-11,historique
+commit,resynthèse hors contexte,f85d74d,2026-12-11,historique
+commit,A3,135c3ce,2026-12-11,historique
+commit,réorganisation A3,d887297,2026-12-11,historique
+commit,"mise en page A0, A1",d0ebc84,2026-12-11,historique
+commit,mise en page A2,b848a9e,2026-12-11,historique
+commit,reproduction HLS,917aafe,2026-12-11,historique
+commit,reproduction VHDL,743b791,2026-12-11,historique
+commit,comparaison entre flots,2a43eb7,2026-12-11,historique
+commit,statistiques chapitre 11,74e9b82,2026-12-11,historique
+commit,étude P0/P1/P2,6504388,2026-12-11,historique
+commit,tableaux A0-A3,8f7433d,2026-12-11,historique
+commit,figures et cross-probing,c862935,2026-12-11,historique
+commit,"choix de LA, graphes, retiming Vivado",7d6f8e6,2026-12-11,historique

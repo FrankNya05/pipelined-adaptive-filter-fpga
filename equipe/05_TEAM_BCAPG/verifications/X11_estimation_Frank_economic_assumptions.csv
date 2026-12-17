@@ -1,0 +1,9 @@
+assumption_id,assumption,value,justification
+A1,Taux ingénieur R_E,100 $/h,énoncé (taux pédagogique)
+A2,Taux technicien R_T,60 $/h,énoncé
+A3,FPGA classe M / classe S,120 $ / 85 $,énoncé
+A4,Fraction de réutilisation alpha,0.30,énoncé
+H1,"A3_FINAL respecte 10 ns sur la classe S (grade plus lent), A1 sur aucune",hypothèse critique non mesurée,marge de 33 % ; ~20 % d'écart mesuré entre deux grades (synthèse d'équipe B)
+A5,Maintenance,"24 h E + 8 h T par an, 3 ans",estimation de l'équipe
+A6,Effort d'optimisation C_opt,74 h E,heures réelles approximatives du projet
+S1,Sensibilité,"0.75, 1.00, 1.25 C_opt",énoncé

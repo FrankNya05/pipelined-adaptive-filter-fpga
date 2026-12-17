@@ -1,0 +1,9 @@
+segment,delai_ns,blocs_VHDL
+Registre de poids (clk->Q),0.226,LMS1/PE2_2/reg16_1
+FIR : multiplieur w.x (DSP48E1) + routage,3.790,FIR1/PE2/mult1
+FIR : additions saturantes PE2 a PE5,5.636,FIR1/PE2..PE5/add1
+Erreur e = d - y (tronc + sous),0.507,LMS1/PE1/tronc1 + sous1
+Multiplieur mu.e (DSP48E1),3.303,LMS1/PE1/mult1
+Multiplieur x.mu_e (DSP48E1),3.198,LMS1/PE2_1/mult1
+Accumulation du poids (add saturant),1.392,LMS1/PE2_1/add1
+Total (data path delay du rapport : 18.049 ns),18.052,

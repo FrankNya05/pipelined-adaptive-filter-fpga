@@ -1,0 +1,9 @@
+defect_id,date,description,reproduction,classification,root_cause,correction,regression_test,status
+D1,2026-12-11,Bruit du jeu de données quasi nul,SNR mesuré très au-dessus de 10 dB,données,script d'origine multipliait le bruit par 10^(-SNR),mise à l'échelle sur la puissance du signal (generer_donnees.m),SNR mesuré 10.19 dB,fermé
+D2,2026-12-11,Première version de A2 : filtre avec w(n-1),relecture de la dérivation,algorithme,mauvaise lecture du Cours 8,filtre avec w(n-D2) (diapo 49),convergence revalidée,fermé
+D3,2026-12-11,Structure RLA à un terme (LA = 1) diverge,simulation double précision,algorithme,pas μ hors de la zone stable pour une seule correction retardée,LA = 3,A2_choix_LA.csv,fermé
+D4,2026-12-11,Timing faussé par les tampons d'E/S (~3 ns),lecture des chemins vers les ports,méthode,synthèse avec IBUF/OBUF,"synthèse hors contexte, délais d'E/S à 0 ns pour toutes les architectures",chemins reg->reg inchangés,fermé
+D5,2026-12-11,Génération HDL de A3 a écrasé le dossier de A2,contenu du dossier netlist de A2,outil / script,répertoire de sortie mal fixé par le script,paramètre fixé par xlsetparam ; A2 régénéré,resynthèse de A2 identique aux rapports commités,fermé
+D6,2026-12-11,Co-simulation HLS en Verilog échoue,journal Vitis HLS,outil,"port nommé ref, mot clé SystemVerilog",co-simulation en VHDL,"cosim PASS, sorties bit-exactes",fermé
+D7,2026-12-11,Analyse du chapitre 11 interrompue (corrcov),exécution du script,outil,fonction d'une boîte à outils non installée,corrélation calculée directement,résultats identiques au prototype,fermé
+D8,2026-12-16,Résultats historiques en int des labs A présentés comme validés,"relecture du banc d'essai (Fulbert, X4)",données / méthode,"mhu déclaré en coef_t, donc int : 0.25 devient 0",résultats int reclassés non validés (classe C) ; reproductions en ap_fixed,reproductions HLS bit-exactes avec MC A1,fermé

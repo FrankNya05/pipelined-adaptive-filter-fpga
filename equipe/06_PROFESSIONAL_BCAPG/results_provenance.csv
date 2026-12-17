@@ -1,0 +1,9 @@
+result,value,produced_by,source_file,raw_or_derived
+T_CP A0/A1/A2/A3,7.468 / 18.377 / 10.995 / 6.403 ns,exporter_comparaisons.m,03_TIMING_RESOURCES/A*_timing_summary.rpt,brut -> dérivé
+Ressources A0-A3,voir resource_comparison.csv,exporter_comparaisons.m,03_TIMING_RESOURCES/A*_utilization.rpt,brut -> dérivé
+Métriques de validation,voir validation_metrics.csv,compute_project_metrics.m,"01_CSV/*_signals.csv, *_weights.csv",dérivé
+Borne d'itération,17.65 / 2.43 ns,exporter_comparaisons.m,01_CSV/critical_path_breakdown.csv,dérivé
+Découpage des chemins,critical_path_breakdown.csv,decomposer_chemins.py,"03_TIMING_RESOURCES/*_timing_paths.rpt, *_chemins_reg_reg.rpt",dérivé
+Comparaison entre flots,cross_flow_comparison.csv,exporter_cross_flow.m,"04_CROSS_FLOW, 03_TIMING_RESOURCES",dérivé
+Précision P0/P1/P2,chapter11_precision.csv,chapter11_analysis.m,03_TIMING_RESOURCES/Chapter11_*,dérivé
+Choix de LA,A2_choix_LA.csv,A2_choix_LA.m,data/inputs/dataset.mat (dépôt),dérivé

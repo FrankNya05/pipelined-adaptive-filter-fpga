@@ -1,0 +1,12 @@
+cle,hypothese,valeur,source
+RE,Taux ingénieur ($/h),100,Énoncé §15.2
+RT,Taux technicien ($/h),60,Énoncé §15.2
+CM,Coût FPGA classe M ($/unité),120,Énoncé §15.5
+CS,Coût FPGA classe S ($/unité),85,Énoncé §15.5
+alpha,Fraction du NRE pour une réutilisation,0.3,Énoncé §15.6
+mA1,Maintenance A1 (h ingénieur / an),10,"Hypothèse pédagogique d'estimation (FA), non mesurée"
+mA3_R1,"Maintenance A3_FINAL, R1 (h ingénieur / an)",16,"Hypothèse pédagogique d'estimation (FA), non mesurée"
+mA3_R2,"Maintenance A3_FINAL, R2 (h ingénieur / an)",20,"Hypothèse pédagogique d'estimation (FA), non mesurée ; +4 h/an : paramètres D1, D2, LA et formats P2 à maintenir"
+ans,Durée de maintenance (ans),3,Énoncé §15.3
+redo,Fraction de l'intégration à refaire lors d'un redesign tardif (I03–I09),0.5,"Hypothèse pédagogique d'estimation (FA), non mesurée"
+fclk,Horloge système exigée par le scénario (MHz),100,"Hypothèse de scénario : T_clk,target = 10 ns du projet"

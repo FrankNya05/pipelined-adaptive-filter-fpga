@@ -1,0 +1,18 @@
+wbs_id,tache,role,heures,taux,cout,hypothese_preuve,owner,commentaire_revision,categorie
+I01,"Spécification de l'interface de l'IP (ports, formats, latence)",E,6,100,600,"Latence A3_FINAL 1 cycle, 1 éch./cycle (final_decision.csv)",FA,estimation initiale,INT
+I02,"Packaging IP (IP Packager, paramètres, version)",E,8,100,800,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I03,"Enveloppe AXI4-Stream (x, d, y) et AXI4-Lite (mu, reset)",E,16,100,1600,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I04,"Intégration IP Integrator (PS Zynq, DMA, interconnexion)",E,12,100,1200,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I05,"Horloges, resets et contraintes XDC",E,6,100,600,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I06,"Implémentation, fermeture du timing et bitstream",E,8,100,800,"WNS A3_FINAL = +3,327 ns à 10 ns après synthèse (final_decision.csv)",FA,estimation initiale,INT
+I07,"Driver et logiciel bare-metal (chargement des vecteurs, lecture de y)",E,12,100,1200,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I08,Validation matérielle sur carte,T,16,60,960,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I09,"Régression : 2000 échantillons, comparaison MATLAB / carte",T,8,60,480,Équivalence A2–A3 vérifiée sur y et sur les poids (final_decision.csv),FA,estimation initiale,INT
+I10,Documentation de l'IP,E,8,100,800,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+I11,Gestion technique,E,4,100,400,"Hypothèse pédagogique d'estimation (FA), non mesurée",FA,estimation initiale,INT
+O01,Dérivation du relaxed look-ahead et choix de LA,E,12,100,1200,"LA = 1 diverge avec mu = 0,25 (A2_choix_LA.csv)",FA,estimation initiale,OPT
+O02,"Modèle A2 (D1 = 5, D2 = 3) et validation MATLAB",E,10,100,1000,"A2 FAIL à 10 ns, WNS −1,538 ns (timing_comparison.csv)",FA,estimation initiale,OPT
+O03,Cut-set retiming A3 et preuve d'équivalence A2–A3,E,12,100,1200,"Écart A2–A3 nul, latence +1 cycle (final_decision.csv)",FA,estimation initiale,OPT
+O04,"Synthèse, cross-probing et décomposition des chemins critiques",E,6,100,600,"critical_path_breakdown.csv, figures crossprobe_*",FA,estimation initiale,OPT
+O05,"Étude de précision finie (P0, P1, P2) et choix de P2",E,0,100,0,"P2 12 bits ROUND/SAT : SNRq 47,4 dB, 0 overflow (final_decision.csv)",FA,estimation initiale,OPT
+O06,Vérifications croisées entre candidats,E,0,100,0,Rapports candidats C1 et C2 (§11),FA,estimation initiale,OPT

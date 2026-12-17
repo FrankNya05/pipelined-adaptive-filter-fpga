@@ -1,0 +1,36 @@
+metrique,scenario,revision,valeur,unite,formule,source_feuille,owner
+C_int,base,R1,9440,$,somme des heures I01-I11 x taux,Revision_Comparison,FA
+C_int,base,R2,9480,$,somme des heures I01-I11 x taux,Revision_Comparison,FA
+C_opt,base,R1,4000,$,somme des heures O01-O06 x taux,Revision_Comparison,FA
+C_opt,base,R2,7200,$,somme des heures O01-O06 x taux,Revision_Comparison,FA
+C_NRE_A3_FINAL,base,R1,13440,$,somme h_i x R_i,Revision_Comparison,FA
+C_NRE_A3_FINAL,base,R2,16680,$,somme h_i x R_i,Revision_Comparison,FA
+C_NRE_A1,base,R1,9440,$,= C_int,Revision_Comparison,FA
+C_NRE_A1,base,R2,9480,$,= C_int,Revision_Comparison,FA
+C_maint_A3_FINAL,base,R1,4800,$,h_maint/an x 3 ans x R_E,Revision_Comparison,FA
+C_maint_A3_FINAL,base,R2,6000,$,h_maint/an x 3 ans x R_E,Revision_Comparison,FA
+C_maint_A1,base,R1,3000,$,h_maint/an x 3 ans x R_E,Revision_Comparison,FA
+C_maint_A1,base,R2,3000,$,h_maint/an x 3 ans x R_E,Revision_Comparison,FA
+C_LC_eng_A3_FINAL,base,R1,18240,$,C_NRE + C_maint,Revision_Comparison,FA
+C_LC_eng_A3_FINAL,base,R2,22680,$,C_NRE + C_maint,Revision_Comparison,FA
+C_LC_eng_A1,base,R1,12440,$,C_NRE + C_maint,Revision_Comparison,FA
+C_LC_eng_A1,base,R2,12480,$,C_NRE + C_maint,Revision_Comparison,FA
+surcout_LC_optimisation,base,R1,5800,$,C_LC_eng_A3 - C_LC_eng_A1,Revision_Comparison,FA
+surcout_LC_optimisation,base,R2,10200,$,C_LC_eng_A3 - C_LC_eng_A1,Revision_Comparison,FA
+delta_C_unit,base,R1,35,$/unite,C_M - C_S,Revision_Comparison,FA
+delta_C_unit,base,R2,35,$/unite,C_M - C_S,Revision_Comparison,FA
+V_BE,base,R1,114.3,unites,C_opt / delta_C_unit,Revision_Comparison,FA
+V_BE,base,R2,205.7,unites,C_opt / delta_C_unit,Revision_Comparison,FA
+bilan_net,V=10,R2,-6850,$,V x delta_C_unit - C_opt,Economics_R2,FA
+bilan_net,V=100,R2,-3700,$,V x delta_C_unit - C_opt,Economics_R2,FA
+bilan_net,V=1000,R2,27800,$,V x delta_C_unit - C_opt,Economics_R2,FA
+C_reuse,alpha=0.30,R2,5004,$,alpha x C_NRE,Economics_R2,FA
+B_reuse,NP=1,R2,11676,$,NP x (C_NRE - C_reuse),Economics_R2,FA
+B_reuse,NP=3,R2,35028,$,NP x (C_NRE - C_reuse),Economics_R2,FA
+B_reuse,NP=5,R2,58380,$,NP x (C_NRE - C_reuse),Economics_R2,FA
+C_redesign_tardif,A1 puis 100 MHz exige,R2,10640,$,C_opt + 0.5 x (I03..I09),Economics_R2,FA
+benefice_redesign_evite,A1 puis 100 MHz exige,R2,3440,$,C_redesign - C_opt (pas de double comptage),Economics_R2,FA
+V_BE,sensibilite 0.75 C_opt,R2,154.3,unites,0.75 C_opt / delta_C_unit,Economics_R2,FA
+V_BE,sensibilite 1.00 C_opt,R2,205.7,unites,C_opt / delta_C_unit,Economics_R2,FA
+V_BE,sensibilite 1.25 C_opt,R2,257.1,unites,1.25 C_opt / delta_C_unit,Economics_R2,FA
+hypothese_critique,M -> S,R2,non verifiee,—,la classe S doit tenir 100 MHz avec A3_FINAL (aucune synthese sur une piece de classe S),Assumptions,FA

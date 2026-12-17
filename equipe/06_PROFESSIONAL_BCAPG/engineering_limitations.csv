@@ -1,0 +1,7 @@
+limitation_id,limitation,possible_consequence,mitigation,evidence
+L1,Timing après synthèse seulement (routage estimé),marge de 3.3 ns réduite ou perdue après routage,implémentation complète et simulation post-implémentation,03_TIMING_RESOURCES/Chapter11_P2_timing_summary.rpt
+L2,Allocation des bits de P2 calibrée sur un seul jeu de données,"saturation de x ou de w0 sur un autre canal, convergence dégradée",rejouer chapter11_analysis.m sur les nouvelles données ; passer à P1 si besoin,01_CSV/chapter11_wordlength_decision.csv
+L3,Un seul pas μ = 0.25 validé,divergence possible des poids avec un autre μ ou un autre LA,revalider avec A2_RLA_reference.m,01_CSV/A2_choix_LA.csv
+L4,Aucune validation sur carte ni mesure de puissance,comportement réel des interfaces et de l'horloge non observé,essai sur carte avant intégration,REPORT_ONLY
+L5,"D1 et D2 imposés, un seul FPGA",conclusions non généralisables à d'autres paramètres ou cibles,refaire la synthèse sur la cible visée,03_TIMING_RESOURCES/
+L6,Synthèse hors contexte avec délais d'E/S nuls,léger échec de hold (WHS = -0.231 ns pour A3_FINAL) et chemins vers les ports non analysés,contraintes set_input_delay / set_output_delay réelles avant intégration,03_TIMING_RESOURCES/Chapter11_P2_timing_summary.rpt

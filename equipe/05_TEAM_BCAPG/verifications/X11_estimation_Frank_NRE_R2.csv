@@ -1,0 +1,14 @@
+wbs_id,task,role,hours,rate,cost,assumption_or_evidence,owner,revision_comment
+1,Revue et préparation du modèle,E,16,100,1600,résultats A3_FINAL,Frank,
+2,Empaquetage IP depuis Model Composer,E,12,100,1200,résultats A3_FINAL,Frank,
+3,Interfaces AXI4-Stream et AXI4-Lite,E,36,100,3600,résultats A3_FINAL,Frank,alignement de la latence d'un cycle (A3)
+4,"Intégration IP Integrator, horloges, reset",E,20,100,2000,résultats A3_FINAL,Frank,
+5,Implémentation et fermeture du timing,E,8,100,800,résultats A3_FINAL,Frank,marge de 3.3 ns mesurée (P2)
+6,Pilote logiciel et application de test,E,24,100,2400,résultats A3_FINAL,Frank,
+7a,Validation sur carte,T,40,60,2400,résultats A3_FINAL,Frank,tests de saturation sur nouvelles données (marges P2)
+7b,Encadrement de la validation,E,12,100,1200,résultats A3_FINAL,Frank,idem
+8,Banc de régression,E,10,100,1000,résultats A3_FINAL,Frank,modèle au bit près et scripts déjà faits
+9,Documentation,E,20,100,2000,résultats A3_FINAL,Frank,plages validées et limites à documenter
+10,Gestion technique,E,10,100,1000,résultats A3_FINAL,Frank,
+11,Simulation post-implémentation,E,12,100,1200,résultats A3_FINAL,Frank,non faite dans le projet
+12,Adaptation des interfaces de 16 à 12 bits,E,6,100,600,résultats A3_FINAL,Frank,précision P2 retenue
